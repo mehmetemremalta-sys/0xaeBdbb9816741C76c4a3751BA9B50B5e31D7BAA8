@@ -1,0 +1,2 @@
+# 0xaeBdbb9816741C76c4a3751BA9B50B5e31D7BAA8
+ılk tokenınızı alın
